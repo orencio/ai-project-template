@@ -370,7 +370,7 @@ Estas trayectorias ilustran transiciones habituales. Registra la autoridad y las
 flowchart TD
 A["Editor de tareas"] --> B["Servicio de tareas"]
 B --> C["Repositorio de tareas"]
-C --> D[("SQLite")]
+C --> D[("Base de datos")]
 C --> E["Resultado de escritura"]
 E --> B
 ```

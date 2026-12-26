@@ -370,7 +370,7 @@ These paths illustrate common transitions. Record the actual authority and dates
 flowchart TD
 A["Task editor"] --> B["Task service"]
 B --> C["Task repository"]
-C --> D[("SQLite")]
+C --> D[("Database")]
 C --> E["Write result"]
 E --> B
 ```
